@@ -1,0 +1,10 @@
+striver-a2z-patterns-java/
+├── .gitignore
+├── LICENSE
+├── README.md
+└── src/
+    ├── Pattern01_RectangularStar.java
+    ├── Pattern02_RightAngledTriangle.java
+    ├── Pattern03_RightAngledNumberPyramid.java
+    ├── ...
+    └── Pattern22_TheNumberPattern.java
