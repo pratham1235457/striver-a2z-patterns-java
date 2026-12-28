@@ -3,7 +3,7 @@ import java.util.*;
 public class Pattern06_Inverted_Right_Angled_Triangle {
     public static void Pattern06(int n) {
         for(int i=n; i>=1; i--) {
-            for(int j=1; j>=i; j++) {
+            for(int j=1; j<=i; j++) {
                 System.out.print(j);
             }
             System.out.println();
@@ -13,7 +13,7 @@ public class Pattern06_Inverted_Right_Angled_Triangle {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         
-        Pattern06_Inverted_Right_Angled_Triangle sol = new Pattern06_Inverted_Right_Angled_Triangle();
-        sol.Pattern06(n);
+        Pattern06(n);
+        sc.close();
     }
 }
